@@ -28,13 +28,14 @@
 ### Kaggleデータ
 
 #### [Titanicデータ](https://www.kaggle.com/c/titanic/data)
-  - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をダウンロード。
+  - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をDL。
  
 #### [House Pricesデータ](https://www.kaggle.com/c/house-prices-advanced-regression-techniques/data)
-  - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をダウンロード。
+  - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をDL。
   
 ### その他（オススメがあればお知らせ下さい）
 
+#### 絶賛募集中
 
 ***
 
