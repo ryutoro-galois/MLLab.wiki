@@ -1,3 +1,11 @@
+## 目次
+### はじめに
+### Mtgの進め方イメージ
+### 利用データ（オープンデータのみ）
+### 環境構築手順
+### 活動予定
+### 活動実績
+
 ## はじめに
 - MLLabの活動Mtgで利用したソースコード・設定ファイル等を格納していきます。
    - データ分析用の言語としては、基本はRまたはPythonを想定していますが、これに限るものではありません。
@@ -47,8 +55,8 @@
     - インストール後、RStudioを起動し、pandoc_available()を実行し、TRUEが出ることを確認してください。
 
 #### Rパッケージのインストール：
-  - RStudioを起動し、下記コマンドを実行し、必要なパッケージのインストールを行ってください。
-  - オプション引数：dependencies = T(True)を付けてください。
+  - RStudioを起動し、下記コマンドを実行し、必要なパッケージをインストールして下さい。  
+  - オプション引数：dependencies = T(True)を付けてください。  
 　　 - install.packages("dplyr", dependencies = T)
      - install.packages("ggplot2", dependencies = T)
      - install.packages("rmarkdown", dependencies = T)
