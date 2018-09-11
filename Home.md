@@ -1,10 +1,10 @@
-# はじめに
+## はじめに
 - MLLabの活動Mtgで利用したソースコード・設定ファイル等を時系列で格納していきます。
-- RまたはPythonを想定しています。
+- データ分析用の言語としては、基本はRまたはPythonを想定していますが、これに限るものではありません。
 
 ***
 
-# Mtgの進め方イメージ
+## Mtgの進め方イメージ
 - Mtg前に、アジェンダと共にGitHubにソースコードを上げておき、各自でソースコードをローカル環境に落としておく
 - Mtgの場では、ソースコードの内容を説明し、各自が都度実行し、実行結果を確認する
 - Mtg後に、各自が好きなように改変し、いじってみる（復習用）
@@ -13,41 +13,65 @@
 
 ***
 
-# 活動実績
+## 活動実績
 
 #### 第7回：2018/09/13(Thu.)
 - 【概要】決定木モデルのパラメータチューニングについて(準備中)
 
+
 #### 第6回：2018/09/11(Tue.)
 - 【概要】決定木モデルの事後剪定(Post-Pruning)について説明
+  - ソースコード：   
+     - [20180911_renderHTML.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180911_renderHTML.R)
+     - [20180911_sample.Rmd](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180911_sample.Rmd)
+     - [TreeSettings.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/TreeSettings.R)
+     - [InitSettings_Titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/InitSettings_Titanic.R)
+     - [utility.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/utility.R)
 
 #### 第5回：2018/09/06(Thu.)
 - 【概要】決定木モデルの事前剪定(Pre-Pruning)について説明
 
   ＜剪定・枝刈り(pruning)の方法＞  
-  [1] 事前剪定(Pre-Pruning)； 最大階層数や分岐数(末端ノード数)のサンプル数を事前に指定する方法（初心者向け）  
-  [2] 事後剪定(Post-Pruning)； とにかく深く掘れるだけ掘っておき、後で最適な分岐数を求めて剪定する方法  
+  [1] 事前剪定(Pre-Pruning)：  最大階層数や分岐数(末端ノード数)のサンプル数を事前に指定する方法  
+  [2] 事後剪定(Post-Pruning)：  とにかく深く掘れるだけ掘っておき、後で最適な分岐数を求めて剪定する方法  
+
+  - ソースコード：   
+     - [20180906_renderHTML.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180906_renderHTML.R)
+     - [20180906_sample.Rmd](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180906_sample.Rmd)
+     - [TreeSettings.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/TreeSettings.R)
+     - [InitSettings_Titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/InitSettings_Titanic.R)
+     - [utility.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/utility.R)
 
 #### 第4回：2018/09/04(Tue.)
 - 【概要】決定木を用いたデータ加工方法の一例の紹介
   - ロジスティック回帰モデルを利用する場合、当モデルは線形モデルの為、目的変数と各説明変数との間には線形関係があることが仮定される。
   - しかし、一般には、目的変数と各説明変数の関係は線形であることは少ない（説明変数[Age]など）。
   - その為、データ加工時に非線形変換を行い、目的変数と各説明変数を線形関係に変換することも多い。
-  - 今回は、一例として、決定木モデルを利用して各説明変数の非線形変換を行った上で、ロジスティック回帰を実施して、精度の改善が見られるかを確認。  
+  - 今回は、データ加工の一例として、決定木モデルを利用して各説明変数の非線形変換を行う。
+  - 非線形変換の実施有無で、ロジスティック回帰を各々実施して、精度の改善が見られるかを確認。  
+  - ソースコード： 略
 
 #### 第3回：2018/08/30(Thu.)
 - 【概要】ロジスティック回帰モデルを用いて、データクレンジング（今回は、欠損値の補完）の有無で精度の向上が見られるかを確認。
   - 説明変数[Age]について1割ほど欠損が存在したので、中央値(Median)で補完し、サンプル数を増やして学習を実施。
   - その結果をKaggleにSubmitしたところ、0.5%ほどですが精度の改善が見られた(74.6% ⇒ 75.1%)。
   - 欠損を補完して、サンプル数を増やすことにより、精度の改善が見られる場合もある。
+  - ソースコード： 略
 
 #### 第2回：2018/08/28(Tue.)
 - 【概要】データの一つの見方として、カテゴリ別の生存率に差異があるかを、以下の2つの方法により各々確認。
   - { 1.基礎集計(1軸／2軸集計)、2.決定木(1変数／2変数) }
-  - 1.および2.の何れもやっていること自体は同じ。
+  - 1.の2.の何れもやっていること自体は同じ。
   - 1.基礎集計はExcelでもピボットテーブル等で集計可能であるが、データを見やすくするようカテゴリを切りなおしたりするのが面倒。
-  - 一方、2. 決定木だとかなり細かいことまで可視化してくれますので、慣れると強力な武器になり得る。
+  - 一方、2. 決定木だとかなり細かいことまで可視化できる為、慣れるとデータ分析の強力な武器になる。
   - 決定木を予測モデルを構築する為だけではなく、データを"見る"(=データの中身を理解する)為に用いると非常に有用。
+  - ソースコード：   
+     - [20180828_renderHTML.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180828_renderHTML.R)
+     - [20180828_sample.Rmd](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180828_sample.Rmd)
+     - [20180828_geom_bar_titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180828_geom_bar_titanic.R)
+     - [20180828_Tree_rpart_1var_titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180828_Tree_rpart_1var_titanic.R)
+     - [20180828_Tree_rpart_2var_titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180828_Tree_rpart_2var_titanic.R)
+     - [utility.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/utility.R)
 
 #### 第1回：2018/08/21(Tue.)
 - 【概要】Titanicデータを例に、データの基本的な見方を説明。
@@ -56,5 +80,8 @@
   - カテゴリ毎に分布を比較することで（相関係数を計算せずとも）相関の高い変数の検討が付けられる。
   - 目的変数(Survived)と説明変数との相関：高いほどモデル精度に寄与する可能性大。
   - 説明変数間の相関：互いに高い変数をモデルに取り込むと悪影響(マルチコ)を及ぼす可能性有り。
+  - ソースコード：   
+     - [20180821_renderHTML.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180821_renderHTML.R)
+     - [20180821_sample.Rmd](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/20180821_sample.Rmd)
 
 以上
