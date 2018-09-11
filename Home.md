@@ -15,9 +15,17 @@
 
 ## 各種オープンデータ
 
-### Titanicデータ
+### Kaggleデータ
+
+#### [Titanicデータ](https://www.kaggle.com/c/titanic/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をダウンロード。
   - [Titanicデータ](https://www.kaggle.com/c/titanic/data)
+
+#### [House Pricesデータ](https://www.kaggle.com/c/house-prices-advanced-regression-techniques/data)
+  - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をダウンロード。
+  
+### その他（オススメがあればお知らせ下さい）
+
 
 ***
 
