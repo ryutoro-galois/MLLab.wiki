@@ -28,6 +28,34 @@
 
 ***
 
+## 環境構築手順
+
+### R環境の構築手順
+
+#### R環境周りのインストール：
+- 下記[1]-[4]の順にインストールして下さい。
+
+  - [1]:R本体   https://cran.ism.ac.jp/
+
+  - [2]:RStudio(IDE;統合開発環境)  https://www.rstudio.com/
+
+  - [3]:Rtools(winのみ;Windows環境でR本体をソースからビルド)  https://cran.r-project.org/bin/windows/Rtools/
+        注.) Rtoolsのインストール時には「EDIT the system PATH」にチェックしてください
+    - インストール後、Sys.getenv('PATH')を実行し、「~Rtools\bin」が含まれていることを確認してください。
+
+  - [4]:pandoc  https://github.com/jgm/pandoc/releases
+    - インストール後、RStudioを起動し、pandoc_available()を実行し、TRUEが出ることを確認してください。
+
+#### Rパッケージのインストール：
+  - RStudioを起動し、下記コマンドを実行し、必要なパッケージのインストールを行ってください。
+  - オプション引数：dependencies = T(True)を付けてください。
+　　 - install.packages("dplyr", dependencies = T)
+     - install.packages("ggplot2", dependencies = T)
+     - install.packages("rmarkdown", dependencies = T)
+     - install.packages("knitr", dependencies = T)  など
+
+***
+
 ## 活動予定
 
 #### 第11回：2018/09/27(Thu.) 12-13時
