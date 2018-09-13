@@ -33,6 +33,9 @@
 #### [House Pricesデータ](https://www.kaggle.com/c/house-prices-advanced-regression-techniques/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をDL。
   
+#### [What's Cooking?データ](https://www.kaggle.com/c/whats-cooking-kernels-only/data)
+  - Kaggleに登録・当コンペ参加の上、[学習用データ(train.json)]と[予測用データ(test.json)]をDL。
+  
 ### その他（オススメがあればお知らせ下さい）
 
 #### 絶賛募集中
@@ -87,7 +90,7 @@
 
 #### 第7回：2018/09/13(Thu.) 12-13時
 -  HousePrice(Kaggle)データのサマリー作成：
-   - 【概要】分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータ概要を把握することを目的とする。
+   - 【概要】分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータの全体像を把握することを目的とする。
    - ソースコード：  
        - [20180913_SummaryInfo.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_SummaryInfo.R)
        - [20180913_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_renderHTML.R) 
