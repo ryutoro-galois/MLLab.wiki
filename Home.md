@@ -86,14 +86,17 @@
 ## 活動実績
 
 #### 第7回：2018/09/13(Thu.) 12-13時
--  HousePrice(Kaggle)データのサマリー作成
+-  HousePrice(Kaggle)データのサマリー作成：
    - 【概要】分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータ概要を把握することを目的とする。
    - ソースコード：  
        - [20180913_SummaryInfo.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_SummaryInfo.R)
        - [20180913_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_renderHTML.R) 
        - [20180913_sample.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_sample.Rmd)
+   - 出力例：  
+       - [HousePriceデータ_サマリー_init_20180913.html(初回実行; すべてcategory扱いで集計したもの)](https://github.com/ryutoro-galois/MLLab/blob/master/html/HousePrice%E3%83%87%E3%83%BC%E3%82%BF_%E3%82%B5%E3%83%9E%E3%83%AA%E3%83%BC_init_20180913.html)
+       - [HousePriceデータ_サマリー_20180913.html(2回目以降; カテゴリ数が100以上の変数はnumeric扱いに修正した上で再集計)](https://github.com/ryutoro-galois/MLLab/blob/master/html/HousePrice%E3%83%87%E3%83%BC%E3%82%BF_%E3%82%B5%E3%83%9E%E3%83%AA%E3%83%BC_20180913.html)
 
--  決定木モデルのパラメータチューニング(caretパッケージ)
+-  決定木モデルのパラメータチューニング(caretパッケージ)：
    - 【概要】モデル精度を上げる為にモデルの内部パラメータ（ハイパーパラメータと呼ぶ）を調整（チューニング）することが多いが、手動では面倒である。今回は、ハイパーパラメータのチューニングを自動で行う方法を紹介する。
    - ソースコード：  
        - [20180913_02_TreeModel_TuningParameter.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_TreeModel_TuningParameter.R)
