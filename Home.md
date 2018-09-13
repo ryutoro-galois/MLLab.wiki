@@ -103,6 +103,11 @@
        - [InitSettings_Titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/InitSettings_Titanic.R)
        - [utility.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/utility.R)
 
+   - 出力例：  
+       - [Titanicデータ決定木モデル_caret_[1_rpart]_20180913.html(cpパラメータをチューニング)](https://github.com/ryutoro-galois/MLLab/blob/master/html/Titanic%E3%83%87%E3%83%BC%E3%82%BF%E6%B1%BA%E5%AE%9A%E6%9C%A8%E3%83%A2%E3%83%87%E3%83%AB_caret_%5B1_rpart%5D_20180913.html)
+
+       - [Titanicデータ決定木モデル_caret_[2_rpart2]_20180913.html(最大階層数をチューニング)](https://github.com/ryutoro-galois/MLLab/blob/master/html/Titanic%E3%83%87%E3%83%BC%E3%82%BF%E6%B1%BA%E5%AE%9A%E6%9C%A8%E3%83%A2%E3%83%87%E3%83%AB_caret_%5B2_rpart2%5D_20180913.html)
+
 #### 第6回：2018/09/11(Tue.) 12-13時
 - 【概要】決定木モデルの事後剪定(Post-Pruning)について説明
 
