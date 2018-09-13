@@ -36,7 +36,7 @@
 #### [【題材3.】  What's Cooking?データ](https://www.kaggle.com/c/whats-cooking-kernels-only/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.json)]と[予測用データ(test.json)]をDL。
   
-### その他（オススメがあればお知らせ下さい）
+### その他（機械学習を実施するのにオススメのオープンデータがありましたらお知らせ下さい）
 
 #### 絶賛募集中
 
