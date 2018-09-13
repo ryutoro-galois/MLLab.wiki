@@ -81,6 +81,10 @@
 #### 第8回：2018/09/18(Tue.) 12-13時
 - 【概要】TBA
 
+***
+
+## 活動実績
+
 #### 第7回：2018/09/13(Thu.) 12-13時
 -  HousePrice(Kaggle)データのサマリー作成
    - 【概要】分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータ概要を把握することを目的とする。
@@ -98,10 +102,6 @@
        - [TreeSettings.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/TreeSettings.R)
        - [InitSettings_Titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/InitSettings_Titanic.R)
        - [utility.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/utility.R)
-
-***
-
-## 活動実績
 
 #### 第6回：2018/09/11(Tue.) 12-13時
 - 【概要】決定木モデルの事後剪定(Post-Pruning)について説明
