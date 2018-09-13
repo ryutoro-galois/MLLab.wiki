@@ -90,7 +90,9 @@
 
 #### 第7回：2018/09/13(Thu.) 12-13時
 -  HousePrice(Kaggle)データのサマリー作成：
-   - 【概要】分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータの全体像を把握することを目的とする。
+   - 【概要】分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。
+   - 今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータの全体像を把握することを目的とする。
+   - データ量が増大するほど、Rawデータを眺めることが難しくなる為、データの概観を掴んでおく必要性は高まる。
    - ソースコード：  
        - [20180913_SummaryInfo.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_SummaryInfo.R)
        - [20180913_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_renderHTML.R) 
