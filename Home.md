@@ -83,14 +83,14 @@
 
 #### 第7回：2018/09/13(Thu.) 12-13時
 -  HousePrice(Kaggle)データのサマリー作成
-   - 分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。
-      - 今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータ概要を把握することを目的とする。
+   - 【概要】分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータ概要を把握することを目的とする。
    - ソースコード：  
        - [20180913_SummaryInfo.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_SummaryInfo.R)
        - [20180913_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_renderHTML.R) 
        - [20180913_sample.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_sample.Rmd)
 
 -  決定木モデルのパラメータチューニング(caretパッケージ)
+   - 【概要】モデル精度を上げる為にモデルの内部パラメータ（ハイパーパラメータと呼ぶ）を調整（チューニング）することが多いが、手動では面倒である。今回は、ハイパーパラメータのチューニングを自動で行う方法を紹介する。
    - ソースコード：  
        - [20180913_02_TreeModel_TuningParameter.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_TreeModel_TuningParameter.R)
        - [20180913_02_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_renderHTML.R)
