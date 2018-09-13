@@ -33,7 +33,7 @@
 #### [【題材2.】 House Pricesデータ](https://www.kaggle.com/c/house-prices-advanced-regression-techniques/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をDL。
   
-#### [【題材3.】  What's Cooking?データ](https://www.kaggle.com/c/whats-cooking-kernels-only/data)
+#### [【題材3.】  What's Cookingデータ](https://www.kaggle.com/c/whats-cooking-kernels-only/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.json)]と[予測用データ(test.json)]をDL。
   
 ### その他（機械学習を実施するのにオススメのオープンデータがありましたらお知らせ下さい）
@@ -79,10 +79,10 @@
 - 【概要】TBA
 
 #### 第9回：2018/09/20(Thu.) 12-13時
-- 【概要】TBA
+- 【概要】What's Cookingデータの概要（サマリー）
 
 #### 第8回：2018/09/18(Tue.) 12-13時
-- 【概要】TBA
+- 【概要】HousePriceデータの回帰予測
 
 ***
 
