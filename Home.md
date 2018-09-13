@@ -82,8 +82,6 @@
 - 【概要】TBA
 
 #### 第7回：2018/09/13(Thu.) 12-13時
--  決定木モデルのパラメータチューニング
-
 -  HousePrice(Kaggle)データのサマリー作成
    - 分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。
       - 今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータ概要を把握することを目的とする。
@@ -91,6 +89,12 @@
        - [20180913_SummaryInfo.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_SummaryInfo.R)
        - [20180913_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_renderHTML.R) 
        - [20180913_sample.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_sample.Rmd)
+
+-  決定木モデルのパラメータチューニング(caretパッケージ)
+   - ソースコード：  
+       - [20180913_02_TreeModel_TuningParameter.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_TreeModel_TuningParameter.R)
+       - [20180913_02_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_renderHTML.R)
+       - [20180913_02_sample.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_sample.Rmd)
 
 ***
 
