@@ -95,6 +95,9 @@
        - [20180913_02_TreeModel_TuningParameter.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_TreeModel_TuningParameter.R)
        - [20180913_02_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_renderHTML.R)
        - [20180913_02_sample.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_02_sample.Rmd)
+       - [TreeSettings.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/TreeSettings.R)
+       - [InitSettings_Titanic.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/InitSettings_Titanic.R)
+       - [utility.R](https://github.com/ryutoro-galois/titaic/blob/master/Rpgm/utility.R)
 
 ***
 
