@@ -82,7 +82,13 @@
 - 【概要】TBA
 
 #### 第7回：2018/09/13(Thu.) 12-13時
-- 【概要】決定木モデルのパラメータチューニングについて(準備中)
+-  1. 決定木モデルのパラメータチューニング
+
+-  2. HousePrice(Kaggle)データのサマリー作成
+    - ソースコード：  
+        - [20180913_SummaryInfo.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_SummaryInfo.R)
+        - [20180913_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_renderHTML.R) 
+        - [20180913_sample.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_sample.Rmd)
 
 ***
 
