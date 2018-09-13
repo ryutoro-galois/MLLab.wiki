@@ -85,7 +85,7 @@
 -  決定木モデルのパラメータチューニング
 
 -  HousePrice(Kaggle)データのサマリー作成
-   - 分析データの説明変数候補が多い場合、データの全体感を把握しておくことが重要になる。
+   - 分析データの説明変数候補が多い場合、全体感を把握しておくことが重要になる。
       - 今回は、KaggleのHousePriceデータを例に取り、データからサマリーを自動作成し、効率良くデータ概要を把握することを目的とする。
    - ソースコード：  
        - [20180913_SummaryInfo.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180913_SummaryInfo.R)
