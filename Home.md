@@ -55,6 +55,9 @@
 
 #### 第8回：2018/09/18(Tue.) 12-13時
 - 【概要】What's Cookingデータの前処理・モデル構築
+- 【Home Priceとにかくやってみた】 https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
+   - 説明変数が多い。いちいち整数値への変換が面倒。-> ダミー変数を作る。  
+   - 'SalePrice'（売却価格）のテールが長い。対数変換した。-> 結局、それではうまくいかず・・・。  
 
 ***
 
