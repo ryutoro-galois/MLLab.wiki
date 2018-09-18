@@ -68,9 +68,34 @@
      - [手順3.] 食材リストの中から頻出の食材(200～300個)を抽出し、各食材の利用有無フラグ(1=利用有り, 0=利用無し)を説明変数として作成する。
      - [手順4.] 決定木モデルを適用する為、料理ごとに正解/不正解フラグを作成する(計20ジャンル)。各項目ごとに決定木モデルを適用する。
 
+   - ソースコード(データ加工)：  
+       - [20180918_ConvertData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_ConvertData_WhatsCook.R)
+       - [20180918_MakeData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_MakeData_WhatsCook.R)
+
+- ソースコード(決定木モデルによる2値分類モデル)：  
+       - [20180918_TreeModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.R)
+       - [20180918_TreeModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.Rmd)
+       - [20180918_renderHTML_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_renderHTML_WhatsCook.R)
+       - [InitSettings_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_WhatsCook.R)
+       - [TreeSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/TreeSettings.R)
+       - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)
+
+- ソースコード(勾配ブースティング(xgboost)モデルによるマルチクラス分類モデル)：  
+       - [20180918_02_xgboostModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)
+       - [20180918_02_xgboostModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)
+       - [20180918_02_renderHTML_whatsCook_xgboostModel.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_02_renderHTML_whatsCook_xgboostModel.R.R)
+       - [InitSettings_02_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_02_WhatsCook.R)
+       - [xgboostSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/xgboostSettings.R)
+       - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)
+
+
+***
+
 - 【(2) Home Priceとにかくやってみた】 https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
    - 説明変数が多い。いちいち整数値への変換が面倒。-> ダミー変数を作る。  
    - 'SalePrice'（売却価格）のテールが長い。対数変換した。-> 結局、それではうまくいかず・・・。  
+
+***
 
 #### 第7回：2018/09/13(Thu.) 12-13時
 -  HousePrice(Kaggle)データのサマリー作成：
