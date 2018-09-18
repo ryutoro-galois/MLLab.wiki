@@ -58,7 +58,13 @@
 ## 活動実績
 
 #### 第8回：2018/09/18(Tue.) 12-13時
+【アジェンダ】
 - (1) What's Cookingデータの前処理・モデル構築
+- (2) HousingPrice予測をとにかくやってみた
+
+***
+
+- (1) What's Cookingデータの前処理・モデル構築    
   【概要】   
   - 元データはjson形式の為、機械学習を行う分析データを設計し、作成する必要がある。本課題ではデータ設計のスキルも問われる。
   - また、目的変数は料理ジャンル(cuisine)であるが、計20種類あるので、単純には多クラス分類となる。
@@ -94,8 +100,9 @@
 
 ***
 
-- 【(2) Home Priceとにかくやってみた】    
-　 - ソースコード(Kaggle Kernel)：    https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
+- 【(2) HousingPrice予測をとにかくやってみた】    
+　 - ソースコード(Kaggle Kernel)：
+     https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
    - 説明変数が多い。いちいち整数値への変換が面倒。-> ダミー変数を作る。  
    - 'SalePrice'（売却価格）のテールが長い。対数変換した。-> 結局、それではうまくいかず・・・。  
 
