@@ -68,12 +68,11 @@
 - (1) What's Cookingデータの前処理・モデル構築    
   【概要】   
   - 元データはjson形式の為、機械学習を行う分析データを設計し、作成する必要がある。
-　　　- 本課題ではデータ設計・加工処理のスキルも問われる。
+     - 本課題ではデータ設計・加工処理のスキルも問われる。
   - 目的変数(分類対象)は料理ジャンル(cuisine)であるが、計20種類あるので、単純には多クラス分類となる。
      - 決定木モデル(=2値分類モデル)を適用するには、料理ごとに正解/不正解フラグ（italianフラグなど）を作る等、目的変数の設定を工夫する必要がある。
 
-　【詳細】   
-  
+  【詳細】   
   - 分析データ作成の流れの一例は以下の通り。
      - [手順1.] json形式のファイルを読込み、構造化の上、csvファイルに変換する (train/testデータ)。
      - [手順2.] train/testデータに用いられている食材(ingredients)のリストを作成する。食材リストに登場する食材総数は7,500種類ほど。
@@ -84,7 +83,7 @@
        - [20180918_ConvertData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_ConvertData_WhatsCook.R)    
        - [20180918_MakeData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_MakeData_WhatsCook.R)    
 
-- ソースコード(決定木モデルによる2値分類モデル)：  
+   - ソースコード(決定木モデルによる2値分類モデル)：  
        - [20180918_TreeModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.R)   
        - [20180918_TreeModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.Rmd)   
        - [20180918_renderHTML_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_renderHTML_WhatsCook.R)   
@@ -92,7 +91,7 @@
        - [TreeSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/TreeSettings.R)   
        - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)   
 
-- ソースコード(勾配ブースティング(xgboost)モデルによるマルチクラス分類モデル)：  
+    - ソースコード(勾配ブースティング(xgboost)モデルによるマルチクラス分類モデル)：  
        - [20180918_02_xgboostModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)   
        - [20180918_02_xgboostModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)   
        - [20180918_02_renderHTML_whatsCook_xgboostModel.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_02_renderHTML_whatsCook_xgboostModel.R.R)   
