@@ -96,14 +96,13 @@
        - [TreeSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/TreeSettings.R)   
        - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)   
 
-    - ソースコード(勾配ブースティング(xgboost)モデルによるマルチクラス分類モデル)：  
+   - ソースコード(勾配ブースティング(xgboost)モデルによるマルチクラス分類モデル)：  
        - [20180918_02_xgboostModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)   
        - [20180918_02_xgboostModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)   
        - [20180918_02_renderHTML_whatsCook_xgboostModel.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_02_renderHTML_whatsCook_xgboostModel.R.R)   
        - [InitSettings_02_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_02_WhatsCook.R)   
        - [xgboostSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/xgboostSettings.R)   
        - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)   
-
 
 ***
 
