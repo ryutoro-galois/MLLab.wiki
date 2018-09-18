@@ -107,8 +107,8 @@
 ***
 
 - 【(2) HousingPrice予測をとにかくやってみた】    
-　 - ソースコード(Kaggle Kernel)：
-      - https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
+　 - ソースコード(Kaggle Kernel)：   
+        - https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
    - 説明変数が多い。いちいち整数値への変換が面倒。-> ダミー変数を作る。  
    - 'SalePrice'（売却価格）のテールが長い。対数変換した。-> 結局、それではうまくいかず・・・。  
 
