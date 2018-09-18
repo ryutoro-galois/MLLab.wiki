@@ -58,10 +58,13 @@
 ## 活動実績
 
 #### 第8回：2018/09/18(Tue.) 12-13時
-- 【(1)概要】What's Cookingデータの前処理・モデル構築
-  - 元データはjson形式の為、機械学習を行う分析データを設計し、作成する必要がある。
-     - また、目的変数は料理ジャンル(cuisine)であるが、計20種類あるので、単純には多クラス分類となる。
+- (1) What's Cookingデータの前処理・モデル構築
+  【概要】   
+  - 元データはjson形式の為、機械学習を行う分析データを設計し、作成する必要がある。本課題ではデータ設計のスキルも問われる。
+  - また、目的変数は料理ジャンル(cuisine)であるが、計20種類あるので、単純には多クラス分類となる。
      - 決定木モデル(=2値分類モデル)を適用するには、料理ごとに正解/不正解フラグ（italianフラグなど）を作る等、目的変数の設定を工夫する必要がある。
+
+　【詳細】   
   - 分析データ作成の流れの一例は以下の通り。
      - [手順1.] json形式のファイルを読込み、構造化の上、csvファイルに変換する (train/testデータ)。
      - [手順2.] train/testデータに用いられている食材(ingredients)のリストを作成する。食材リストに登場する食材総数は7,500種類ほど。
@@ -69,29 +72,30 @@
      - [手順4.] 決定木モデルを適用する為、料理ごとに正解/不正解フラグを作成する(計20ジャンル)。各項目ごとに決定木モデルを適用する。
 
    - ソースコード(データ加工)：  
-       - [20180918_ConvertData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_ConvertData_WhatsCook.R)
-       - [20180918_MakeData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_MakeData_WhatsCook.R)
+       - [20180918_ConvertData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_ConvertData_WhatsCook.R)    
+       - [20180918_MakeData_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_MakeData_WhatsCook.R)    
 
 - ソースコード(決定木モデルによる2値分類モデル)：  
-       - [20180918_TreeModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.R)
-       - [20180918_TreeModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.Rmd)
-       - [20180918_renderHTML_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_renderHTML_WhatsCook.R)
-       - [InitSettings_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_WhatsCook.R)
-       - [TreeSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/TreeSettings.R)
-       - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)
+       - [20180918_TreeModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.R)   
+       - [20180918_TreeModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_TreeModel_WhatsCook.Rmd)   
+       - [20180918_renderHTML_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_renderHTML_WhatsCook.R)   
+       - [InitSettings_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_WhatsCook.R)   
+       - [TreeSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/TreeSettings.R)   
+       - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)   
 
 - ソースコード(勾配ブースティング(xgboost)モデルによるマルチクラス分類モデル)：  
-       - [20180918_02_xgboostModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)
-       - [20180918_02_xgboostModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)
-       - [20180918_02_renderHTML_whatsCook_xgboostModel.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_02_renderHTML_whatsCook_xgboostModel.R.R)
-       - [InitSettings_02_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_02_WhatsCook.R)
-       - [xgboostSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/xgboostSettings.R)
-       - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)
+       - [20180918_02_xgboostModel_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)   
+       - [20180918_02_xgboostModel_WhatsCook.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/.R)   
+       - [20180918_02_renderHTML_whatsCook_xgboostModel.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180918_02_renderHTML_whatsCook_xgboostModel.R.R)   
+       - [InitSettings_02_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_02_WhatsCook.R)   
+       - [xgboostSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/xgboostSettings.R)   
+       - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)   
 
 
 ***
 
-- 【(2) Home Priceとにかくやってみた】 https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
+- 【(2) Home Priceとにかくやってみた】    
+　 - ソースコード(Kaggle Kernel)：    https://www.kaggle.com/jakishi/is-mll-house-price-correlation-over-0-5  
    - 説明変数が多い。いちいち整数値への変換が面倒。-> ダミー変数を作る。  
    - 'SalePrice'（売却価格）のテールが長い。対数変換した。-> 結局、それではうまくいかず・・・。  
 
