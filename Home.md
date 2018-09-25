@@ -68,12 +68,14 @@
      - ランダムフォレストモデルは、複数の決定木を多数回実施し、多数決で決定するアンサンブル型のモデル。
      - モデル内のパラメータは、「1回の決定木作成で使用する変数の数」と「決定木を試行する回数」の2つ。
    - ソースコード(規模別モデル)：  
-       - [.R]()
+       - TBA
    - ソースコード(ランダムフォレストモデル)：  
-       - [.R]()
+       - [20180925_RandomForestModel_HousingPrice.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180925_RandomForestModel_HousingPrice.R)
+       - [20180925_RandomForestModel_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180925_RandomForestModel_renderHTML.R)
+       - [20180925_RandomForestModel_sample.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20180925_RandomForestModel_sample.Rmd)
+       - [RandomForestSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/RandomForestSettings.R)
+       - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)
    
-
-
 #### 第9回：2018/09/20(Thu.) 12-13時
 - 繁忙期の為中止
 
