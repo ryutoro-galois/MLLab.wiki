@@ -76,8 +76,12 @@
        - [RandomForestSettings.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/RandomForestSettings.R)
        - [utility.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/utility.R)
    
+***
+
 #### 第9回：2018/09/20(Thu.) 12-13時
 - 繁忙期の為中止
+
+***
 
 #### 第8回：2018/09/18(Tue.) 12-13時
 
