@@ -43,17 +43,63 @@
 
 ***
 
-## 活動予定
+## 活動予定 (テーマ募集中!!)
 
-#### 第12回：2018/10/02(Tue.) 12-13時
+#### 第20回(第9回)：2018/10/30(Tue.) 12-13時
+- TBA
+
+#### 第19回(第8回)：2018/10/25(Thu.) 12-13時
+- TBA
+
+#### 第18回(第7回)：2018/10/23(Tue.) 12-13時
+- TBA
+
+#### 第17回(第6回)：2018/10/18(Thu.) 12-13時
+- TBA
+
+#### 第16回(第5回)：2018/10/16(Tue.) 12-13時
+- TBA
+
+#### 第15回(第4回)：2018/10/11(Thu.) 12-13時
+- TBA
+
+#### 第14回(第3回)：2018/10/09(Tue.) 12-13時
+- TBA
+
+***
+
+## 活動実績
+
+#### 第13回(第2回)：2018/10/04(Thu.) 12-13時
+-【概要】What's cookingデータの分析結果の共有
+  - Kaggle Kernel(Python)による分析（s.takahashi）
+     - Kaggle Kernel(Python)環境にて、データ加工・モデル構築を実施。
+     - モデルは決定木とランダムフォレストの2手法を利用。
+     - 決定木の深さ(max_depth)は1~49まで変えながら試行。 
+     - [ソースコード・分析結果(Kaggle Kernel)](https://www.kaggle.com/sakura0415/kernel7906e7a930)
+
+***
+
+  - 料理ジャンルごとの食材ワードのWordCloudによる可視化 (r.sato)
+     - 料理ジャンルごとに食材ワード(ingredients)の頻度集計を行い、wordCloudに投入。
+     - 単純にやると、salt, suger, say.source等、頻度が高いワードが出てきてしまいイマイチ。
+     - そこで、ストップワードを設定し、除外することで、いい感じのwordCloudが出来上がる。
+     - ソースコード：  
+       - [20181004_WordCloud_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181004_WordCloud_WhatsCook.R)
+       - [20181004_renderHTML_WordCloud_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181004_renderHTML_WordCloud_WhatsCook.R) 
+       - [20181004_sample.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181004_sample.Rmd)
+
+***
+
+#### 第12回(第1回)：2018/10/02(Tue.) 12-13時
 - イントロ（自己紹介、活動趣旨、データ分析環境、活動内容）
+
+***
 
 #### 第11回：2018/09/27(Thu.) 12-13時
 - 繁忙期の為中止
 
 ***
-
-## 活動実績
 
 #### 第10回：2018/09/25(Tue.) 12-13時
 - 【概要】HousePriceデータの回帰予測（cont.）
