@@ -83,7 +83,7 @@
   - 料理ジャンルごとの食材ワードのWordCloudによる可視化 (r.sato)
      - 料理ジャンルごとに食材ワード(ingredients)の頻度集計を行い、wordCloudに投入。
      - 単純にやると、salt, suger, say.source等、頻度が高いワードが出てきてしまいイマイチ。
-     - そこで、ストップワードを設定し、除外することで、いい感じのwordCloudが出来上がる。
+     - そこで、ストップワードを設定し除外することでいい感じのwordCloudが出来上がる。
      - ソースコード：  
        - [20181004_WordCloud_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181004_WordCloud_WhatsCook.R)
        - [20181004_renderHTML_WordCloud_WhatsCook.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181004_renderHTML_WordCloud_WhatsCook.R) 
