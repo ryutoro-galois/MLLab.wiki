@@ -70,6 +70,8 @@
        - [20181009_fastrText_WhatsCook_Corr_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr_renderHTML.R) 
        - [20181009_fastrText_WhatsCook_Corr.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr.Rmd) 
        - [InitSettings_Cook_03.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_Cook_03.R)
+   - 分析結果(例)：  
+       - [Similarity_WhatsCook_%5Bm_cuisine%5D_20181009.html](https://github.com/ryutoro-galois/MLLab/blob/master/html/Similarity_WhatsCook_%5Bm_cuisine%5D_20181009.html)
 
 ***
 
