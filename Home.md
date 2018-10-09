@@ -72,7 +72,7 @@
    - 【概要】：下記(a),(b)について、それぞれ可視化を実施。
      - (a)料理ジャンル(20種類)の近さ、(b)各料理ジャンル内での食材の近さ。
      - 単語埋め込み(Word Embedding)の手法を利用して、数万～数百万次元のテキスト情報を数百次元に圧縮したモデルを構築。
-     - さらに、単語間の関係を2次元上に可視化する為に、t-SNEで2次元で次元圧縮した上でプロット。   
+     - さらに、単語間の関係を2次元上に可視化する為に、t-SNEで2次元に圧縮した上でプロット。   
    - ソースコード：  
        - [20181009_fastrText_WhatsCook_Corr.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr.R) 
        - [20181009_fastrText_WhatsCook_Corr_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr_renderHTML.R) 
