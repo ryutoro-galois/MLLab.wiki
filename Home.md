@@ -63,6 +63,10 @@
 #### 第15回(第4回)：2018/10/11(Thu.) 12-13時
 - ☆☆☆ディープラーニングによる画像識別(Mr.ikeda)
 
+***
+
+## 活動実績
+
 #### 第14回(第3回)：2018/10/09(Tue.) 12-13時
 - What's cookingデータの料理ジャンル・食材の相関分析 (r.sato)
    - ソースコード：  
@@ -74,8 +78,6 @@
        - [Similarity_WhatsCook_[m_cuisine]_20181009.html](https://github.com/ryutoro-galois/MLLab/blob/master/html/Similarity_WhatsCook_%5Bm_cuisine%5D_20181009.html)
 
 ***
-
-## 活動実績
 
 #### 第13回(第2回)：2018/10/04(Thu.) 12-13時
 -【概要】What's cookingデータの分析結果の共有    
