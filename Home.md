@@ -69,12 +69,9 @@
 
 #### 第14回(第3回)：2018/10/09(Tue.) 12-13時
 - What's cookingデータの料理ジャンル・食材の相関分析 (r.sato)
-   - 【概要】：
+   - 【概要】(a)料理ジャンル(20種類)の近さ、および(b)各料理ジャンル内での食材の近さについて可視化を実施。
      - 単語埋め込み(Word Embedding)の手法を利用して、数万～数百万次元のテキスト情報を数百次元に圧縮したモデルを構築。
-     - さらに、単語間の関係を2次元上に可視化する為に、t-SNEで2次元で次元圧縮した上でプロット。
-     - 以下の2点について可視化を実施。
-        - 料理ジャンル(20種類)の近さ
-        - 各料理ジャンル内での食材の近さ  
+     - さらに、単語間の関係を2次元上に可視化する為に、t-SNEで2次元で次元圧縮した上でプロット。   
    - ソースコード：  
        - [20181009_fastrText_WhatsCook_Corr.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr.R) 
        - [20181009_fastrText_WhatsCook_Corr_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr_renderHTML.R) 
