@@ -33,8 +33,12 @@
 #### [【題材2.】 House Pricesデータ](https://www.kaggle.com/c/house-prices-advanced-regression-techniques/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をDL。
   
-#### [【題材3.】  What's Cookingデータ](https://www.kaggle.com/c/whats-cooking-kernels-only/data)
+#### [【題材3.】  What's Cookingデータ(Kernel Only)](https://www.kaggle.com/c/whats-cooking-kernels-only/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.json)]と[予測用データ(test.json)]をDL。
+
+#### [【題材4.】  PUBG Gameデータ(Kernel Only)](https://www.kaggle.com/c/pubg-finish-placement-prediction/data)
+  - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をDL。
+ 
   
 ### その他
   - [機械学習を行う際に利用可能なデータセット一覧](https://github.com/arXivTimes/arXivTimes/tree/master/datasets)
