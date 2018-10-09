@@ -64,7 +64,12 @@
 - ☆☆☆ディープラーニングによる画像識別(Mr.ikeda)
 
 #### 第14回(第3回)：2018/10/09(Tue.) 12-13時
-- (テーマがなければ) What's cookingデータの料理ジャンル・食材の相関分析 (r.sato)
+- What's cookingデータの料理ジャンル・食材の相関分析 (r.sato)
+   - ソースコード：  
+       - [20181009_fastrText_WhatsCook_Corr.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr.R) 
+       - [20181009_fastrText_WhatsCook_Corr_renderHTML.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr_renderHTML.R) 
+       - [20181009_fastrText_WhatsCook_Corr.Rmd](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/20181009_fastrText_WhatsCook_Corr.Rmd) 
+       - [InitSettings_Cook_03.R](https://github.com/ryutoro-galois/MLLab/blob/master/Rpgm/InitSettings_Cook_03.R)
 
 ***
 
