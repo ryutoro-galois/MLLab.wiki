@@ -38,7 +38,7 @@
 
 #### [【題材4.】  PUBG Gameデータ(Kernel Only)](https://www.kaggle.com/c/pubg-finish-placement-prediction/data)
   - Kaggleに登録・当コンペ参加の上、[学習用データ(train.csv)]と[予測用データ(test.csv)]をDL。
- 
+  - データリークの為、データ差し替え(V2)
   
 ### その他
   - [機械学習を行う際に利用可能なデータセット一覧](https://github.com/arXivTimes/arXivTimes/tree/master/datasets)
